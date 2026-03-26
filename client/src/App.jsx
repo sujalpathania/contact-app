@@ -4,7 +4,7 @@ import Navbar from './components/Navbar';
 import ContactForm from './components/ContactForm';
 import ContactList from './components/ContactList';
 
-const API_URL = 'http://localhost:5000/api/contacts';
+const API_URL = `${import.meta.env.VITE_API_URL}/api/contacts`;
 
 function App() {
   const [contacts, setContacts] = useState([]);
